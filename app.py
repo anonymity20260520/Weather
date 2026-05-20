@@ -334,7 +334,7 @@ def main():
         r2[3].metric("Max wind (m/s)", f"{df['wind'].max():.1f}")
 
     with tab_anim:
-        st.subheader("1. Temperature patterns by month")
+        st.subheader("1. Animation of the temperature patterns by month")
         anim_df = df.assign(
             month=df["date"].dt.month.map(lambda m: MONTH_LABELS[m - 1])
         )
