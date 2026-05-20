@@ -1,0 +1,7 @@
+# Streamlit API keys — do not commit the real file
+.streamlit/secrets.toml
+
+.vscode/
+.ipynb_checkpoints/
+.DS_Store*
+__pycache__/
